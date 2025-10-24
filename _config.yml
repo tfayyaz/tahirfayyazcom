@@ -1,0 +1,21 @@
+title: Tahir Fayyaz
+email: tahirfayyaz@gmail.com
+description: >-
+  Technical blog covering parallel web research agents, AI, and data engineering
+baseurl: ""
+url: "https://tfayyaz.github.io"
+github_username: tfayyaz
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude files
+exclude:
+  - .claude/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

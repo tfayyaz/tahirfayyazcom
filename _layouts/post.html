@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article>
+  <h2 class="post-title">{{ page.title }}</h2>
+  <div class="post-meta">
+    Published on {{ page.date | date: "%B %d, %Y" }}
+  </div>
+  
+  {% if page.summary %}
+  <div class="post-summary">
+    <strong>Summary:</strong> {{ page.summary }}
+  </div>
+  {% endif %}
+  
+  <div class="post-content">
+    {{ content }}
+  </div>
+</article>
